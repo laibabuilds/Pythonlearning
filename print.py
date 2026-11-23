@@ -1,0 +1,5 @@
+print("welcome to my program")
+print("this is my first python file")
+print("My name is laiba Shahzadi")
+print ("im Bscs student")
+print("i read in" ,2+3,"semester")
